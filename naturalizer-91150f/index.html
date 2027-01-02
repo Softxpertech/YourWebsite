@@ -1,0 +1,22 @@
+<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><script>location.replace("v1.html"+location.hash)</script><meta http-equiv="refresh" content="0;url=v1.html"><style>.lsx,.lsx *{box-sizing:border-box;font-family:system-ui,sans-serif}
+.lsx-sec{background:#fff;color:#14171a;padding:48px 20px}.lsx-in{max-width:1100px;margin:auto}
+.lsx-two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.lsx-shot{height:360px;border:1px solid #d8dde3;border-radius:10px;overflow:hidden;position:relative;background:#f4f5f7}
+.lsx-shot img{width:100%}.lsx-shot iframe{width:200%;height:200%;border:0;transform:scale(.5);transform-origin:0 0;pointer-events:none}
+.lsx-shot p{padding:24px}.lsx-sec li{margin:8px 0;line-height:1.5}
+.lsx-bar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:2147483000;display:flex;gap:10px;align-items:center;background:#111;color:#fff;padding:10px 12px;border-radius:12px;max-width:94vw;flex-wrap:wrap;justify-content:center}
+.lsx-bar button,.lsx-bar a{background:#fff;color:#111;border:0;border-radius:8px;padding:11px 16px;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
+body{padding-bottom:90px}@media(max-width:700px){.lsx-two{grid-template-columns:1fr}.lsx-shot{height:260px}.lsx-bar{left:10px;transform:none;max-width:calc(100vw - 100px)}}</style><section class="lsx lsx-sec"><div class="lsx-in"><h2>Today and what it could be</h2><div class="lsx-two"><div><h3>Today</h3><div class="lsx-shot"><p>We couldn’t find a website of your own for this business.</p></div></div><div><h3>A new design</h3><div class="lsx-shot"><iframe title="New design" loading="lazy" src="v1.html"></iframe></div></div></div></div></section><script>(function(){var C={"t": "ls-ed226eb7a8500810c6ff7ada", "f": "naturalizer-91150f", "n": "Shahin Sujon"},d=document,L=localStorage,S=sessionStorage;
+try{if(location.hash==="#owner")L.ls_owner=1}catch(e){}
+function own(){try{return !!L.ls_owner}catch(e){return false}}
+if(window.top!==window){var x=d.getElementById("lsx-bar");if(x)x.remove();return}
+var live=!/^(127\.|localhost)/.test(location.hostname)&&location.protocol.indexOf("http")===0;
+var page=(location.pathname.match(/(v\d+)\.html/)||[0,"home"])[1];
+function send(k){if(!C.t||!live||own()||navigator.webdriver)return Promise.resolve(false);
+return fetch("https://ntfy.sh/"+C.t,{method:"POST",body:JSON.stringify({f:C.f,e:k,v:page}),keepalive:true}).then(function(r){return r.ok},function(){return false})}
+var seen;try{seen=S.ls_seen}catch(e){}
+if(!seen)setTimeout(function(){if(d.visibilityState==="visible"){send("view");try{S.ls_seen=1}catch(e){}}},5000);
+var b=d.getElementById("lsx-bar");if(!b)return;var btn=b.querySelector("button");
+if(btn)btn.onclick=function(){if(!btn.dataset.ok){btn.dataset.ok=1;btn.textContent="Tap again to confirm";return}
+btn.disabled=true;send("want").then(function(ok){
+b.querySelector("span").textContent=ok?"Thank you. "+C.n+" has been told.":"Please send us a quick message to confirm:";
+btn.style.display="none";b.querySelectorAll("a").forEach(function(a){a.hidden=false})})}})();</script>
